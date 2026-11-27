@@ -25,7 +25,7 @@ export default function FooterSection() {
         </h3>
 
         <p className="font-serif italic text-sm text-[#667049] max-w-[320px] mx-auto leading-relaxed">
-          We eagerly look forward to sharing this unforgettable milestone and joyous celebration with our cherished family and friends.
+          We look forward to celebrating our wedding day with our family and friends.
         </p>
 
         <p className="font-viaoda text-base text-[#7d2732] tracking-wider pt-2">
@@ -33,11 +33,11 @@ export default function FooterSection() {
         </p>
 
         <div className="pt-4 border-t border-[#7d273220]">
-          <span className="font-mono text-xs tracking-widest text-[#7d2732] font-semibold">
-            #SamikshaandVedant2027
+          <span className="font-serif text-xs tracking-widest text-[#7d2732] font-semibold">
+            #SamikshaAndVedant
           </span>
           <p className="text-[10px] text-[#667049]/70 uppercase tracking-widest mt-2">
-            Wedding Invitation &bull; Mahal Pink Edition
+            Wedding Celebration &bull; Amravati
           </p>
         </div>
       </div>

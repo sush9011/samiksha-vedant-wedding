@@ -12,7 +12,6 @@ export default function BottomNav({ onScrollTo }: BottomNavProps) {
     { id: "hero", label: "Home", icon: Home },
     { id: "couple", label: "Couple", icon: Users },
     { id: "program", label: "Program", icon: Calendar },
-    { id: "gallery", label: "Gallery", icon: Image },
   ];
 
   return (

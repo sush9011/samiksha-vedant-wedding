@@ -11,6 +11,10 @@
   --soft-line: rgba(125, 39, 50, 0.28);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 * {
   box-sizing: border-box;
 }

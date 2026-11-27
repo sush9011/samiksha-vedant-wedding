@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { MapPin, Navigation, Clock, Coffee, Heart, Music, Utensils, Sparkles, Moon } from "lucide-react";
+import { Navigation, Clock, Palette, Sun, Flame, PartyPopper } from "lucide-react";
 
 export default function EventsTimeline() {
   const mapUrl = "https://maps.app.goo.gl/jLattQaZdrVdPXLs6";
@@ -11,29 +11,33 @@ export default function EventsTimeline() {
       date: "Wednesday, 27 Jan 2027",
       time: "05:00 PM onwards",
       title: "Mehendi Ceremony",
-      desc: "An evening of intricate henna art, music & laughter",
-      icon: Coffee,
+      desc: "Traditional henna application, music, and tea with family.",
+      icon: Palette,
+      badge: "Henna & Music",
     },
     {
       date: "Thursday, 28 Jan 2027",
       time: "10:00 AM onwards",
       title: "Haldi Rasam",
-      desc: "A vibrant morning splashed with turmeric, love & blessings",
-      icon: Sparkles,
+      desc: "Morning turmeric ceremony with immediate family and relatives.",
+      icon: Sun,
+      badge: "Turmeric Blessings",
     },
     {
       date: "Friday, 29 Jan 2027",
       time: "12:30 PM (Auspicious Muhurt)",
       title: "Wedding Ceremony (Marriage Muhurt)",
-      desc: "Sacred vows & auspicious wedding rituals",
-      icon: Heart,
+      desc: "Traditional wedding rituals, vows, and blessings followed by lunch.",
+      icon: Flame,
+      badge: "Sacred Vows",
     },
     {
       date: "Saturday, 30 Jan 2027",
       time: "07:00 PM onwards",
       title: "Grand Reception",
-      desc: "Dinner, celebratory toast & felicitations with family and friends",
-      icon: Music,
+      desc: "Dinner and reception celebrating the newly wedded couple.",
+      icon: PartyPopper,
+      badge: "Celebration Dinner",
     },
   ];
 
@@ -106,20 +110,22 @@ export default function EventsTimeline() {
                 </div>
 
                 <div className="flex-1 bg-[#fcf1e0] rounded-xl p-4 border border-[#7d273220] shadow-sm hover:border-[#7d273240] transition-colors">
-                  <div className="flex items-center justify-between mb-1">
+                  <div className="flex items-center justify-between mb-1.5">
                     <span className="font-serif font-semibold text-xs tracking-wide text-[#7d2732]">
                       {evt.date}
                     </span>
-                    <Icon className="w-4 h-4 text-[#c5a059]" />
+                    <div className="w-8 h-8 rounded-full bg-[#fcf1e0] border border-[#c5a059]/60 flex items-center justify-center shadow-xs text-[#7d2732]">
+                      <Icon className="w-4 h-4 text-[#c5a059]" />
+                    </div>
                   </div>
-                  <h4 className="font-viaoda text-base text-[#7d2732] font-medium">
+                  <h4 className="font-viaoda text-[17px] text-[#7d2732] font-medium leading-snug">
                     {evt.title}
                   </h4>
                   <div className="flex items-center gap-1.5 text-[11px] font-sans text-[#7d2732] mt-1 font-medium">
                     <Clock className="w-3 h-3 text-[#c5a059]" />
                     <span>{evt.time}</span>
                   </div>
-                  <p className="text-xs text-[#667049] mt-1 leading-relaxed">
+                  <p className="text-xs text-[#667049] mt-1.5 leading-relaxed">
                     {evt.desc}
                   </p>
                 </div>

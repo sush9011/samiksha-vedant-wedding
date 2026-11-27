@@ -109,17 +109,17 @@ export default function HeroSection() {
         </div>
 
         {/* Scroll Down Invitation Cue */}
-        <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center">
+        <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-30 flex flex-col items-center">
           <button
             onClick={scrollToNext}
             aria-label="Scroll down to couple details"
             className="group flex flex-col items-center gap-1 text-[#7d2732] hover:text-[#621d26] transition-colors focus:outline-none"
           >
-            <span className="text-[10px] uppercase font-sans tracking-[0.2em] font-semibold opacity-85 group-hover:opacity-100">
-              Scroll Down
+            <span className="text-[9px] uppercase font-sans tracking-[0.22em] font-medium opacity-75 group-hover:opacity-100">
+              Scroll
             </span>
-            <div className="w-7 h-7 rounded-full bg-[#fcf1e0]/90 border border-[#7d273233] shadow-md flex items-center justify-center group-hover:scale-110 group-hover:border-[#7d273266] transition-transform animate-bounce">
-              <ChevronDown className="w-4 h-4 text-[#7d2732]" />
+            <div className="w-6 h-6 rounded-full bg-[#fcf1e0]/90 border border-[#7d273233] shadow-sm flex items-center justify-center group-hover:border-[#7d273266] transition-transform">
+              <ChevronDown className="w-3.5 h-3.5 text-[#7d2732]" />
             </div>
           </button>
         </div>

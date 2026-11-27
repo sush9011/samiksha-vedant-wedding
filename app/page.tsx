@@ -50,11 +50,7 @@ export default function WeddingCardPage() {
         </div>
 
         {/* Section 4: Photo Gallery */}
-        <div id="gallery">
-          <PhotoGallery />
-        </div>
-
-        {/* Section 7: Panoramic Footer */}
+        {/* Section 5: Panoramic Footer */}
         <FooterSection />
 
         {/* Spacer for bottom floating nav */}
@@ -66,4 +62,3 @@ export default function WeddingCardPage() {
     </main>
   );
 }
-

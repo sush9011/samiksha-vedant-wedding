@@ -101,19 +101,15 @@ export default function EnvelopeCover({ onOpen, guestName }: EnvelopeCoverProps)
             )}
           </div>
 
-          {/* Bottom Open Button with Pulse Effect */}
+          {/* Bottom Open Button */}
           <div className="flex flex-col items-center space-y-2 w-full">
             <button
               onClick={handleOpen}
-              className="group relative flex items-center justify-center gap-2.5 w-full max-w-[240px] py-3.5 px-6 rounded-full bg-[#7d2732] text-[#fcf1e0] font-sans text-xs uppercase tracking-[0.2em] font-semibold shadow-xl hover:bg-[#641f28] active:scale-95 transition-all duration-300 ring-2 ring-[#c5a059]/50 hover:ring-[#c5a059]"
+              className="group relative flex items-center justify-center gap-2 w-full max-w-[220px] py-3 px-6 rounded-full bg-[#7d2732] text-[#fcf1e0] font-sans text-xs uppercase tracking-[0.2em] font-semibold shadow-xl hover:bg-[#641f28] active:scale-95 transition-all duration-300 border border-[#c5a059]/40"
             >
               <MailOpen className="w-4 h-4 transition-transform group-hover:-translate-y-0.5" />
               <span>Open Invitation</span>
-              <Sparkles className="w-3.5 h-3.5 text-[#c5a059] animate-pulse" />
             </button>
-            <p className="text-[10px] tracking-widest text-[#7d273280] uppercase">
-              Click to open &amp; play music
-            </p>
           </div>
         </div>
       </div>

@@ -29,25 +29,7 @@ export default function BrideGroomSection() {
       <div className="relative max-w-[480px] mx-auto space-y-12">
         {/* Bride Card */}
         <div className="flex flex-col items-center text-center">
-          {/* Framed Photo */}
-          <div className="relative mb-5 p-2 rounded-2xl bg-gradient-to-b from-[#e6d5b8]/40 via-transparent to-[#e6d5b8]/30 shadow-md">
-            {/* Elegant double-border frame without overlapping artwork */}
-            <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-xl p-1.5 border-2 border-[#c5a059] bg-[#fcf1e0] shadow-inner flex items-center justify-center">
-              {/* Photo clipped inside frame */}
-              <div className="relative w-full h-full rounded-lg overflow-hidden border border-[#7d273226]">
-                <picture>
-                  <source srcSet="/photos/6.webp" type="image/webp" />
-                  <img
-                    src="/photos/6.png"
-                    alt="Samiksha"
-                    loading="eager"
-                    className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105"
-                  />
-                </picture>
-              </div>
-            </div>
-          </div>
-
+          {/* Framed Photo with Clean Architectural Border */}
           {/* Bride Details */}
           <span className="text-[10px] uppercase tracking-[0.25em] text-[#667049] font-medium">
             The Bride
@@ -65,6 +47,7 @@ export default function BrideGroomSection() {
             <p className="font-medium">&amp; Mrs. Ritu Pusadkar</p>
           </div>
         </div>
+
         {/* Center Divider Ornament */}
         <div className="flex flex-col items-center justify-center my-6">
           <img
@@ -74,26 +57,11 @@ export default function BrideGroomSection() {
             className="w-16 h-auto object-contain opacity-85 select-none"
           />
         </div>
+
         {/* Groom Card */}
         <div className="flex flex-col items-center text-center">
-          {/* Framed Photo */}
-          <div className="relative mb-5 p-2 rounded-2xl bg-gradient-to-b from-[#e6d5b8]/40 via-transparent to-[#e6d5b8]/30 shadow-md">
-            {/* Elegant double-border frame without overlapping artwork */}
-            <div className="relative w-44 h-56 md:w-52 md:h-64 rounded-xl p-1.5 border-2 border-[#c5a059] bg-[#fcf1e0] shadow-inner flex items-center justify-center">
-              {/* Photo clipped inside frame */}
-              <div className="relative w-full h-full rounded-lg overflow-hidden border border-[#7d273226]">
-                <picture>
-                  <source srcSet="/photos/5.webp" type="image/webp" />
-                  <img
-                    src="/photos/5.png"
-                    alt="Vedant"
-                    loading="eager"
-                    className="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105"
-                  />
-                </picture>
-              </div>
-            </div>
-          </div>
+          {/* Framed Photo with Clean Architectural Border */}
+
 
           {/* Groom Details */}
           <span className="text-[10px] uppercase tracking-[0.25em] text-[#667049] font-medium">
